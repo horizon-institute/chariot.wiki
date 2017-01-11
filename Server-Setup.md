@@ -1,6 +1,7 @@
 Chariot includes a bash script that will start chariot as a set of docker containers on a linux machine.
 
 First, [install docker compose](https://docs.docker.com/compose/install/).
+
 Then, in the chariot directory run:
 
 	./start.sh
