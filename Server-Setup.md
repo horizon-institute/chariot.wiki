@@ -1,4 +1,4 @@
-Chariot includes a bash script that will start chariot as a set of docker containers on a Mac OS X or Linux machine.
+Chariot includes a bash script that will start chariot as a set of docker containers on a Mac OS X or Linux machine. Such as an [Amazon Web Service instance](https://aws.amazon.com/)
 
 First though, [install docker compose](https://docs.docker.com/compose/install/).
 
