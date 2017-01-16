@@ -2,7 +2,7 @@
 
 All API calls require an API key. An API key is created with the server, and can be found via the Django admin interface at /admin. Alternatively there is also an endpoint 
 
-    GET /api/hub/_<HUB MAC Address>_/token
+`GET /api/hub/_<HUB MAC Address>_/token`
 
 
 ## API Calls
