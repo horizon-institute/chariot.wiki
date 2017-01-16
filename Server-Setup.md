@@ -8,7 +8,7 @@ First though, [install docker compose](https://docs.docker.com/compose/install/)
 
 	./start.sh
 
-This script will walk you through the rest of the setup. It can configure chariot to run on https by specifying the domain ask if you want to run chariot https, and will get certificates for them before starting up the server.
+This script will walk you through the rest of the setup. It can configure chariot to run on https by specifying the domain, and will get the necessary certificates before starting up the server.
 It will take some time to start up first time. But, when it is finished CharIoT will be running.
 
 The first time you open CharIoT in a browser, it will ask you to create an admin user for the system.
