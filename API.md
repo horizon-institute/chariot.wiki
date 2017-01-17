@@ -19,8 +19,9 @@ All parameters are optional
 * sensors - comma separated list of sensor ids, defaults to all sensors
 * channels - comma separated list of channels, defaults to all non-hidden channels. Use 'all' to output all channels, including signal strength and battery
 * simplify - set to false to return all data
-* start - start datetime for data
-* end - end datetime for data
+* start - limits to data after start date. Date formatted as 
+* end - limits to data before end date. Date formatted as
+
 
     GET /api/hub/_<HUB MAC Address>_/ping
 
