@@ -1,13 +1,12 @@
 ## API Key
 
 All API calls require an API key. An API key is created with the server, and can be found via the Django admin interface at /admin. Alternatively there is also an endpoint 
-
-    GET /api/hub/<HUB MAC Address>/token
+GET /api/hub/_HUB MAC Address_/token
 
 
 ## API Calls
 
-    GET /api/deployments 
+### GET /api/deployments 
 
 Returns a json object containing information about all deployments
 
@@ -27,7 +26,7 @@ Returns a json object containing information about all deployments
 ]}]
 ```
 
-    GET /api/deployment/<deployment_id>/data
+### GET /api/deployment/_deployment_id_/data
 
 Returns the sensor data for a deployment
 ### Parameters
@@ -39,10 +38,10 @@ All parameters are optional
 * end - limits to data before end date. Date formatted as
 
 
-    GET /api/hub/_<HUB MAC Address>_/ping
+### GET /api/hub/_HUB MAC Address_/ping
 
 Method for hub to ping the server
 
-    POST /api/reading
+### POST /api/reading
 
 Endpoint used to post new sensor readings to the server.
