@@ -11,7 +11,7 @@ These pages document how to set up Chariot in three steps.
 3. Set up a deployment. Joel TODO.
 
 # Developers API
-(BETA). Once the Chariot instance is up and running, developers can retrieve data from it using this [simple API](). 
+(BETA). Once the Chariot instance is up and running, developers can retrieve data from it using this [simple API](https://github.com/horizon-institute/chariot/wiki/API). 
 
 
 
