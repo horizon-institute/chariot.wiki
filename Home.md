@@ -1,1 +1,1 @@
-Welcome to the chariot wiki!
+Chariot is a web-based system designed to store and visualise data from environmental sensors. Chariot enables monitoring of domestic environmental conditions of one or more properties. Chariot is optimised to work with the temperature/humidity/electricity sensors from [OpenEnergyMonitor] (https://openenergymonitor.org/emon/hardware).  
