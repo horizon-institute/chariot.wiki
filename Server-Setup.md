@@ -13,10 +13,13 @@ Make sure you are a member of the docker user group:
 	./start.sh
 
 This script will walk you through the rest of the setup. It can configure chariot to run on https by specifying the domain, and will get the necessary certificates before starting up the server.
-It will take some time to start up first time. But, when it is finished CharIoT will be running.
+It will take some time to start up first time. But, when it is finished CharIoT will be running; check it using 
 
-The first time you open CharIoT in a browser, it will ask you to create an admin user for the system.
+    $ docker ps
 
+Make sure to enable HTTP access for the security group your instance is associated with (e.g., add a rule in the AWS management console). 
+
+The first time you open CharIoT in a browser, it will ask you to create an admin user for the system. 
 Note: this docker app is tested to work in an Amazon EC2 instance with the following (standard) properties, 
 * Ubuntu Server 16.04 LTS (HVM),EBS General Purpose (SSD) Volume Type.
-Make sure to enable HTTP access for the security group your instance is associated with (e.g., add a rule in the AWS management console). 
+
