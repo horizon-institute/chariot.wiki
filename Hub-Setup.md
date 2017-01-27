@@ -22,19 +22,22 @@ Procedure:
 <!--* [Login to the emonpi](https://community.openenergymonitor.org/t/login-into-emonpi/899).-->
 * Enable SSH on the Pi (it is now disabled by default) and make the device secure (change default password and enable key authentication for SSH).
 
-      `$ sudo raspi-config`
+     `$ sudo raspi-config`
 
 Navigate to 'advanced settings' to enable SSH. 
 
 * Update the OS with any security patches.
 
- `$ sudo apt-get update`
+    `$ sudo apt-get update`
 
- `$ sudo apt-get upgrage`
+    `$ sudo apt-get upgrage`
 
-`$ sudo reboot`
+    `$ sudo reboot`
 
 ***
+* Install git
+
+    $ sudo apt-get install git
 
 * Update the firmware of the RFM69 board using the instruction on [this wiki](https://wiki.openenergymonitor.org/index.php/RFM69Pi_V3#Upgrading_RFM69Pi_Firmware_Direct_from_the_Pi)
 
@@ -50,7 +53,7 @@ Navigate to 'advanced settings' to enable SSH.
 
 * Install EmonHub software from above repo
 
-`$ git clone https://github.com/emonhub/emonhub.git`
+    `$ git clone https://github.com/emonhub/emonhub.git`
 
 * Replace src files and settings file for emon hub with ones from the hub directory in this repo
 * Verify that the service file for emon hub is present, if it isn't then make one (an example for init.d is in this repo)
