@@ -16,7 +16,10 @@ Software:
 * Python development tools
 
 
-Procedure:
+## Procedure
+
+### Prepare the Pi
+
 * Burn the latest [Raspbian lite image](https://www.raspberrypi.org/downloads/raspbian/) to the SD card and boot up the RPi with the sd card inserted.
 * [Login to the RPi](https://www.raspberrypi.org/forums/viewtopic.php?&t=20616).
 <!--* [Login to the emonpi](https://community.openenergymonitor.org/t/login-into-emonpi/899).-->
@@ -35,6 +38,8 @@ Navigate to 'advanced settings' to enable SSH.
     `$ sudo reboot`
 
 ***
+### Install required software
+
 * Install git
 
     `$ sudo apt-get install git`
