@@ -20,6 +20,7 @@ It will take some time to start up first time. But, when it is finished CharIoT 
 Make sure to enable HTTP access for the security group your instance is associated with (e.g., add a rule in the AWS management console). 
 
 The first time you open CharIoT in a browser, it will ask you to create an admin user for the system. 
+
 Note: this docker app is tested to work in an Amazon EC2 instance with the following (standard) properties, 
 * Ubuntu Server 16.04 LTS (HVM),EBS General Purpose (SSD) Volume Type.
 
