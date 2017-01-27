@@ -33,9 +33,23 @@ Navigate to 'advanced settings' to enable SSH.
 
  `$ sudo apt-get upgrage`
 
-* Update the firmware of the RFM69 board using the instruction on [this wiki](https://wiki.openenergymonitor.org/index.php/RFM69Pi_V3)
-* Install NodeJS and Python Dev Tools 
+* Update the firmware of the RFM69 board using the instruction on [this wiki](https://wiki.openenergymonitor.org/index.php/RFM69Pi_V3#Upgrading_RFM69Pi_Firmware_Direct_from_the_Pi)
+
+* Install NodeJS, for example, following these [instructions](http://thisdavej.com/beginners-guide-to-installing-node-js-on-a-raspberry-pi/)
+
+    `$ curl -sL https://deb.nodesource.com/setup_7.x | sudo -E bash -`
+
+
+    `$ sudo apt-get install nodejs`
+
+* Install python Dev Tools
+
+    `$ sudo apt-get istall python-dev`
+
 * Install EmonHub software from above repo
+
+
+
 * Replace src files and settings file for emon hub with ones from the hub directory in this repo
 * Verify that the service file for emon hub is present, if it isn't then make one (an example for init.d is in this repo)
 * Clone the local-web-service files onto your pi, npm install the packages needed and add a start up service for the node app
