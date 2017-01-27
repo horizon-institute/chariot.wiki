@@ -18,7 +18,8 @@ Software:
 
 Procedure:
 
-* Burn the latest Raspbian lite image to the SD card
+* Burn the latest [Raspbian lite image](https://www.raspberrypi.org/downloads/raspbian/) to the SD card.
+* [Login to the RPi](https://www.raspberrypi.org/forums/viewtopic.php?&t=20616) 
 * [Login to the emonpi](https://community.openenergymonitor.org/t/login-into-emonpi/899).
 * Enable SSH on the Pi (it is now disabled by default) and make the device secure (change default password and enable key authentication for SSH), type
 
