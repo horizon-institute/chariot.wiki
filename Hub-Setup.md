@@ -17,11 +17,10 @@ Software:
 
 
 Procedure:
-
-* Burn the latest [Raspbian lite image](https://www.raspberrypi.org/downloads/raspbian/) to the SD card.
-* [Login to the RPi](https://www.raspberrypi.org/forums/viewtopic.php?&t=20616) 
+* Burn the latest [Raspbian lite image](https://www.raspberrypi.org/downloads/raspbian/) to the SD card and boot up the RPi with the sd card inserted.
+* [Login to the RPi](https://www.raspberrypi.org/forums/viewtopic.php?&t=20616).
 <!--* [Login to the emonpi](https://community.openenergymonitor.org/t/login-into-emonpi/899).-->
-* Enable SSH on the Pi (it is now disabled by default) and make the device secure (change default password and enable key authentication for SSH), type
+* Enable SSH on the Pi (it is now disabled by default) and make the device secure (change default password and enable key authentication for SSH).
 
       `$ sudo raspi-config`
 
@@ -39,10 +38,9 @@ Navigate to 'advanced settings' to enable SSH.
 
     `$ curl -sL https://deb.nodesource.com/setup_7.x | sudo -E bash -`
 
-
     `$ sudo apt-get install nodejs`
 
-* Install python Dev Tools
+* Install Python Dev Tools
 
     `$ sudo apt-get istall python-dev`
 
