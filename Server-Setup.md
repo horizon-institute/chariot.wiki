@@ -6,7 +6,7 @@ Clone the chariot repository (or [download](https://github.com/horizon-institute
 
 Make sure you are a member of the docker user group:
 
-$ usermod -a -G docker username
+         $ usermod -a -G docker username
 
  and then, in the chariot directory run:
 
