@@ -20,7 +20,7 @@ Procedure:
 
 * Burn the latest [Raspbian lite image](https://www.raspberrypi.org/downloads/raspbian/) to the SD card.
 * [Login to the RPi](https://www.raspberrypi.org/forums/viewtopic.php?&t=20616) 
-* [Login to the emonpi](https://community.openenergymonitor.org/t/login-into-emonpi/899).
+<!--* [Login to the emonpi](https://community.openenergymonitor.org/t/login-into-emonpi/899).-->
 * Enable SSH on the Pi (it is now disabled by default) and make the device secure (change default password and enable key authentication for SSH), type
 
       `$ sudo raspi-config`
@@ -28,6 +28,11 @@ Procedure:
 Navigate to 'advanced settings' to enable SSH. 
 
 * Update the OS with any security patches.
+
+ `$ sudo apt-get update`
+
+ `$ sudo apt-get upgrage`
+
 * Update the firmware of the RFM69 board using the instruction on [this wiki](https://wiki.openenergymonitor.org/index.php/RFM69Pi_V3)
 * Install NodeJS and Python Dev Tools 
 * Install EmonHub software from above repo
