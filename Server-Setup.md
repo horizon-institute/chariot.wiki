@@ -2,7 +2,13 @@ Chariot includes a bash script that will start chariot as a set of docker contai
 
 First though, [install docker compose](https://docs.docker.com/compose/install/). (You may have to [install docker engine](https://docs.docker.com/engine/installation/) if you're setting up the server on a Linux distribution).
 
-Clone the chariot repository (or [download](https://github.com/horizon-institute/chariot/archive/master.zip) and extract it) and then, in the chariot directory run:
+Clone the chariot repository (or [download](https://github.com/horizon-institute/chariot/archive/master.zip) and extract it).
+
+Make sure you are a member of the docker user group:
+
+$ usermod -a -G docker username
+
+ and then, in the chariot directory run:
 
 	./start.sh
 
