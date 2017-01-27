@@ -10,3 +10,7 @@ This script will walk you through the rest of the setup. It can configure chario
 It will take some time to start up first time. But, when it is finished CharIoT will be running.
 
 The first time you open CharIoT in a browser, it will ask you to create an admin user for the system.
+
+Note: this docker app is tested to work in an Amazon EC2 instance with the following (standard) properties, 
+* Amazon Linux AMI 2016.03.0
+* 1 Core vCPU (up to 3.3 GHz), 1 GiB Memory RAM, 8 GB Storage
