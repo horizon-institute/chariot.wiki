@@ -48,7 +48,7 @@ Navigate to 'advanced settings' to enable SSH.
 
 * Install EmonHub software from above repo
 
-
+`$ git clone https://github.com/emonhub/emonhub.git`
 
 * Replace src files and settings file for emon hub with ones from the hub directory in this repo
 * Verify that the service file for emon hub is present, if it isn't then make one (an example for init.d is in this repo)
