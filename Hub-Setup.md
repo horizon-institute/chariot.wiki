@@ -37,7 +37,7 @@ Navigate to 'advanced settings' to enable SSH.
 ***
 * Install git
 
-    $ sudo apt-get install git
+    `$ sudo apt-get install git`
 
 * Update the firmware of the RFM69 board using the instruction on [this wiki](https://wiki.openenergymonitor.org/index.php/RFM69Pi_V3#Upgrading_RFM69Pi_Firmware_Direct_from_the_Pi)
 
@@ -49,7 +49,7 @@ Navigate to 'advanced settings' to enable SSH.
 
 * Install Python Dev Tools
 
-    `$ sudo apt-get istall python-dev`
+    `$ sudo apt-get install python-dev`
 
 * Install EmonHub software from above repo
 
