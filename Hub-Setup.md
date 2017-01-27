@@ -18,20 +18,20 @@ Software:
 
 Procedure:
 
-1. Burn the latest Raspbian lite image to the SD card
-2. [Login to the emonpi](https://community.openenergymonitor.org/t/login-into-emonpi/899).
-3. Enable SSH on the Pi (it is now disabled by default) and make the device secure (change default password and enable key authentication for SSH), type
+* Burn the latest Raspbian lite image to the SD card
+* [Login to the emonpi](https://community.openenergymonitor.org/t/login-into-emonpi/899).
+* Enable SSH on the Pi (it is now disabled by default) and make the device secure (change default password and enable key authentication for SSH), type
 
       `$ sudo raspi-config`
 
 Navigate to 'advanced settings' to enable SSH. 
 
-4. Update the OS with any security patches.
-5. Update the firmware of the RFM69 board using the instruction on [this wiki](https://wiki.openenergymonitor.org/index.php/RFM69Pi_V3)
-6. Install NodeJS and Python Dev Tools 
-7. Install EmonHub software from above repo
-8. Replace src files and settings file for emon hub with ones from the hub directory in this repo
-9. Verify that the service file for emon hub is present, if it isn't then make one (an example for init.d is in this repo)
-10. Clone the local-web-service files onto your pi, npm install the packages needed and add a start up service for the node app
-11. Register your pi on the installed chariot server using the mac address for interface eth0
-12. Verify that the dip switches on the emonTH sensors you wish to use are set according [this page](https://openenergymonitor.org/emon/modules/emonTH) - node ID 23 is for the external sensor
+* Update the OS with any security patches.
+* Update the firmware of the RFM69 board using the instruction on [this wiki](https://wiki.openenergymonitor.org/index.php/RFM69Pi_V3)
+* Install NodeJS and Python Dev Tools 
+* Install EmonHub software from above repo
+* Replace src files and settings file for emon hub with ones from the hub directory in this repo
+* Verify that the service file for emon hub is present, if it isn't then make one (an example for init.d is in this repo)
+* Clone the local-web-service files onto your pi, npm install the packages needed and add a start up service for the node app
+* Register your pi on the installed chariot server using the mac address for interface eth0
+* Verify that the dip switches on the emonTH sensors you wish to use are set according [this page](https://openenergymonitor.org/emon/modules/emonTH) - node ID 23 is for the external sensor
