@@ -22,19 +22,14 @@ Procedure:
 2. [Login to the emonpi](https://community.openenergymonitor.org/t/login-into-emonpi/899).
 3. Enable SSH on the Pi (it is now disabled by default) and make the device secure (change default password and enable key authentication for SSH), type
 
-      $ sudo raspi-config 
+      `$ sudo raspi-config`
 
 Navigate to 'advanced settings' to enable SSH. 
 
-4. Update the OS with any security patches
-
-      `$ sudo apt-get update`
-
-`      $ sudo apt-get upgrade`
-
-4. Update the firmware of the RFM69 board using the instruction on [this wiki](https://wiki.openenergymonitor.org/index.php/RFM69Pi_V3)
-5. Install NodeJS and Python Dev Tools
-6. Install EmonHub software from above repo
+4. Update the OS with any security patches.
+5. Update the firmware of the RFM69 board using the instruction on [this wiki](https://wiki.openenergymonitor.org/index.php/RFM69Pi_V3)
+6. Install NodeJS and Python Dev Tools 
+7. Install EmonHub software from above repo
 7. Replace src files and settings file for emon hub with ones from the hub directory in this repo
 8. Verify that the service file for emon hub is present, if it isn't then make one (an example for init.d is in this repo)
 9. Clone the local-web-service files onto your pi, npm install the packages needed and add a start up service for the node app
