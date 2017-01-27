@@ -60,8 +60,22 @@ Navigate to 'advanced settings' to enable SSH.
 
     `$ git clone https://github.com/emonhub/emonhub.git`
 
-* Replace src files and settings file for emon hub with ones from the hub directory in this repo
+* Replace src files and settings file for emon hub with ones from the hub directory in this repo:
+
+    `$ git clone https://github.com/horizon-institute/chariot.git`
+
+    `$ cp -R chariot/hub/emonhub/src emonhub`
+
+    `$ cp chariot/hub/emonhub/emonhub.service emonhub/service`
+
+    `$ cp chariot/hub/emonhub/settings_file.txt emonhub`
+
 * Verify that the service file for emon hub is present, if it isn't then make one (an example for init.d is in this repo)
 * Clone the local-web-service files onto your pi, npm install the packages needed and add a start up service for the node app
+
+    `$ npm install chariot/hub/local-web-service`
+
+
+
 * Register your pi on the installed chariot server using the mac address for interface eth0
 * Verify that the dip switches on the emonTH sensors you wish to use are set according [this page](https://openenergymonitor.org/emon/modules/emonTH) - node ID 23 is for the external sensor
