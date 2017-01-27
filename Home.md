@@ -8,7 +8,7 @@ These pages document how to set up Chariot in three steps.
 
 1. [Set up the web server](https://github.com/horizon-institute/chariot/wiki/Server-Setup).
 2. [Configure the emon sensors and hub](https://github.com/horizon-institute/chariot/wiki/Hub-Setup). 
-3. Set up a deployment. Joel TODO.
+3. [Set up a deployment](https://github.com/horizon-institute/chariot/wiki/Deployment-setup).
 
 # Developers API
 (BETA). Once the Chariot instance is up and running, developers can retrieve data from it using this [simple API](https://github.com/horizon-institute/chariot/wiki/API). 
