@@ -35,7 +35,7 @@ Navigate to 'advanced settings' to enable SSH.
 
 * Update the firmware of the RFM69 board using the instruction on [this wiki](https://wiki.openenergymonitor.org/index.php/RFM69Pi_V3#Upgrading_RFM69Pi_Firmware_Direct_from_the_Pi)
 
-* Install NodeJS, for example, following these [instructions](http://thisdavej.com/beginners-guide-to-installing-node-js-on-a-raspberry-pi/)
+* Install NodeJS, for example, following these [instructions](http://thisdavej.com/beginners-guide-to-installing-node-js-on-a-raspberry-pi/), or in brief:
 
     `$ curl -sL https://deb.nodesource.com/setup_7.x | sudo -E bash -`
 
