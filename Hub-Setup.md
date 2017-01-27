@@ -28,8 +28,9 @@ Navigate to 'advanced settings' to enable SSH.
 
 4. Update the OS with any security patches
 
-      $ sudo apt-get update
-      $ sudo apt-get upgrade
+      `$ sudo apt-get update`
+
+`      $ sudo apt-get upgrade`
 
 4. Update the firmware of the RFM69 board using the instruction on [this wiki](https://wiki.openenergymonitor.org/index.php/RFM69Pi_V3)
 5. Install NodeJS and Python Dev Tools
