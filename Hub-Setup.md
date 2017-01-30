@@ -28,6 +28,7 @@ Software:
 ### Prepare the Pi
 
 * Burn the latest [Raspbian lite image](https://www.raspberrypi.org/downloads/raspbian/) to the SD card and boot up the RPi with the sd card inserted.
+* Connect a monitor, keyboard, and ethernet cable to the Pi, then power it up. 
 * [Login to the RPi](https://www.raspberrypi.org/forums/viewtopic.php?&t=20616).
 <!--* [Login to the emonpi](https://community.openenergymonitor.org/t/login-into-emonpi/899).-->
 * Enable SSH on the Pi (it is now disabled by default) and make the device secure (change default password and enable key authentication for SSH).
@@ -110,6 +111,9 @@ The RPi is now configured and will send any data received from the sensors to yo
 ### Sensor config
 
 * Set the dip switches on the emonTH sensors you wish to use are set according [this page](https://openenergymonitor.org/emon/modules/emonTH) - node ID 23 is for the external sensor
-* Insert batteries
-* Connect the CT clamp to the emont
+* Insert batteries in the emonTH sensors
+* Connect the CT clamp to the emonTx, insert batteries, clamp around the electricity cable you wish to monitor 
+
+
+
 
