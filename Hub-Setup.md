@@ -70,18 +70,27 @@ Navigate to 'advanced settings' to enable SSH.
 
     `$ cp emonhub/settings_file.txt /etc/default/emonhub`
 
-* Verify that the service file for emon hub is present, if it isn't then make one (an example for init.d is in this repo)
-* Clone the local-web-service files onto your pi, npm install the packages needed and add a start up service for the node app
-
-    `$ npm install chariot/hub/local-web-service`
-
-
 * Restart service and check it's running 
 
     `$ sudo systemctl stop emonhub.service `
     `$ sudo systemctl start emonhub.service `
     `$ sudo systemctl status emonhub.service `
 
+* Clone the local-web-service files onto your pi, npm install the packages needed and add a start up service for the node app
 
-* Register your pi on the installed chariot server using the mac address for interface eth0
+    `$ cd chariot/hub/local-web-service`
+    `$ npm install`
+
+cd
+
+* Update the URL variable string on line 13 of chariot/hub/local-web-service/routes/index.js to match the URL of your chariot web server
+* Register your pi on the installed chariot server (on the web app) using the mac address for interface eth0, find your mac address:
+
+    `$ ifconfig eth0`
+
+* enable the serial port for the radio on the raspberri pi by updating the line enable_uart=0 to enable_uart=1 in the file /boot/config.txt
+
+
+
+
 * Verify that the dip switches on the emonTH sensors you wish to use are set according [this page](https://openenergymonitor.org/emon/modules/emonTH) - node ID 23 is for the external sensor
