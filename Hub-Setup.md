@@ -84,17 +84,21 @@ _**Important**: all commands assume current location is /home/pi_
 * Restart service and check it's running:
 
     `$ sudo systemctl stop emonhub.service `
+
     `$ sudo systemctl start emonhub.service `
+
     `$ sudo systemctl status emonhub.service `
 
 * Install the chariot local-web-service:
 
     `$ cd chariot/hub/local-web-service`
+
     `$ npm install`
 
 * Add a start up service for the node app:
     
     `$ sudo cp chariot/hub/local-web-service/chariot.service /etc/systemd/system/`
+
     `$ sudo systemctl enable chariot.service`
 
 * Update the URL on line 13 of chariot/hub/local-web-service/routes/index.js to match the URL of your chariot web server (e.g., your Amazon EC2 instance).
