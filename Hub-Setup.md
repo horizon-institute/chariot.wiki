@@ -3,11 +3,18 @@
 ## Requirements
 
 Hardware:
+* EmonBase (Raspberry Pi + RFM69 Pi Board) [Link](https://shop.openenergymonitor.com/emonbase-web-connected-base-station/) with 8GB SD Card (the hub)
+
+OR if bought separately: 
 * Raspberry Pi (At least a Pi2 B model)
 * Raspberry Pi power supply
 * Ethernet cable
 * 8GB SD Card
 * RFM69 Pi Board - [Link](https://shop.openenergymonitor.com/rfm69pi-433mhz-raspberry-pi-base-station-receiver-board/) 
+
+Sensors 
+* emonTx + CT clamp(s) (electricity monitor) - [Link](https://shop.openenergymonitor.com/emontx-v3-electricity-monitoring-transmitter/) (you can only have 1 per hub)
+* emonTH temperature/humidity sensors [Link](https://shop.openenergymonitor.com/emonth-v2-temperature-humidity-node/) (you can have up to 4 per hub)
 
 Software:
 * Image for Latest lite version of Raspbian - this can be downloaded from [here](https://www.raspberrypi.org/downloads/raspbian/)
@@ -58,6 +65,8 @@ Navigate to 'advanced settings' to enable SSH.
 
 * Install EmonHub software from above repo
 
+_**Important**: all commands assume current location is /home/pi_
+
     `$ git clone https://github.com/emonhub/emonhub.git`
 
     `$ git clone https://github.com/emonhub/dev-emonhub.git ~/dev-emonhub && ~/dev-emonhub/install`
@@ -76,21 +85,31 @@ Navigate to 'advanced settings' to enable SSH.
     `$ sudo systemctl start emonhub.service `
     `$ sudo systemctl status emonhub.service `
 
-* Clone the local-web-service files onto your pi, npm install the packages needed and add a start up service for the node app
+* Clone the local-web-service files onto your pi, npm install the packages needed 
 
     `$ cd chariot/hub/local-web-service`
     `$ npm install`
 
-cd
+* Add a start up service for the node app
+    
+    `$ sudo cp chariot/hub/local-web-service/chariot.service /etc/systemd/system/`
+    `$ sudo systemctl enable chariot.service`
 
 * Update the URL variable string on line 13 of chariot/hub/local-web-service/routes/index.js to match the URL of your chariot web server
-* Register your pi on the installed chariot server (on the web app) using the mac address for interface eth0, find your mac address:
+* Register your pi on the installed chariot server (on the web app) using the mac address for interface eth0, find it using:
 
     `$ ifconfig eth0`
 
-* enable the serial port for the radio on the raspberri pi by updating the line enable_uart=0 to enable_uart=1 in the file /boot/config.txt
+* Enable the serial port for the radio on the raspberri pi by updating the line enable_uart=0 to enable_uart=1 in the file /boot/config.txt
 
+    `$ sudo reboot`
 
+The RPi is now configured and will send any data received from the sensors to your web server.
 
+***
+### Sensor config
 
-* Verify that the dip switches on the emonTH sensors you wish to use are set according [this page](https://openenergymonitor.org/emon/modules/emonTH) - node ID 23 is for the external sensor
+* Set the dip switches on the emonTH sensors you wish to use are set according [this page](https://openenergymonitor.org/emon/modules/emonTH) - node ID 23 is for the external sensor
+* Insert batteries
+* Connect the CT clamp to the emont
+
