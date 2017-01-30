@@ -76,6 +76,12 @@ Navigate to 'advanced settings' to enable SSH.
     `$ npm install chariot/hub/local-web-service`
 
 
+* Restart service and check it's running 
+
+    `$ sudo systemctl stop emonhub.service `
+    `$ sudo systemctl start emonhub.service `
+    `$ sudo systemctl status emonhub.service `
+
 
 * Register your pi on the installed chariot server using the mac address for interface eth0
 * Verify that the dip switches on the emonTH sensors you wish to use are set according [this page](https://openenergymonitor.org/emon/modules/emonTH) - node ID 23 is for the external sensor
