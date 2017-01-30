@@ -13,7 +13,7 @@ OR if bought separately:
 * RFM69 Pi Board - [Link](https://shop.openenergymonitor.com/rfm69pi-433mhz-raspberry-pi-base-station-receiver-board/) 
 
 Sensors:
-* emonTx + CT clamp(s) (electricity monitor) - [Link](https://shop.openenergymonitor.com/emontx-v3-electricity-monitoring-transmitter/) (you can only have 1 per hub)
+* emonTx + CT clamp(s) (electricity monitor) and/or optical sensor - [Link](https://shop.openenergymonitor.com/emontx-v3-electricity-monitoring-transmitter/) (you can only have 1 emonTx per hub, but each supports up to 4 channels)
 * emonTH temperature/humidity sensors - [Link](https://shop.openenergymonitor.com/emonth-v2-temperature-humidity-node/) (you can have up to 4 per hub)
 
 Software:
