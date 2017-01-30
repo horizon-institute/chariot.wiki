@@ -66,9 +66,9 @@ Navigate to 'advanced settings' to enable SSH.
 
     `$ git clone https://github.com/horizon-institute/chariot.git`
 
-    `$ cp -R chariot/hub/emonhub/src emonhub`
+    `$ cp -R chariot/hub/emonhub/ .`
 
-    `$ cp chariot/hub/emonhub/settings_file.txt /etc/default/emonhub`
+    `$ cp emonhub/settings_file.txt /etc/default/emonhub`
 
 * Verify that the service file for emon hub is present, if it isn't then make one (an example for init.d is in this repo)
 * Clone the local-web-service files onto your pi, npm install the packages needed and add a start up service for the node app
