@@ -3,7 +3,7 @@
 ## Requirements
 
 Hardware:
-* EmonBase (Raspberry Pi + RFM69 Pi Board) [Link](https://shop.openenergymonitor.com/emonbase-web-connected-base-station/) with 8GB SD Card (the hub)
+* EmonBase (Raspberry Pi + RFM69 Pi Board) with 8GB SD Card (the hub) - [Link](https://shop.openenergymonitor.com/emonbase-web-connected-base-station/) 
 
 OR if bought separately: 
 * Raspberry Pi (At least a Pi2 B model)
@@ -12,16 +12,17 @@ OR if bought separately:
 * 8GB SD Card
 * RFM69 Pi Board - [Link](https://shop.openenergymonitor.com/rfm69pi-433mhz-raspberry-pi-base-station-receiver-board/) 
 
-Sensors 
+Sensors:
 * emonTx + CT clamp(s) (electricity monitor) - [Link](https://shop.openenergymonitor.com/emontx-v3-electricity-monitoring-transmitter/) (you can only have 1 per hub)
-* emonTH temperature/humidity sensors [Link](https://shop.openenergymonitor.com/emonth-v2-temperature-humidity-node/) (you can have up to 4 per hub)
+* emonTH temperature/humidity sensors - [Link](https://shop.openenergymonitor.com/emonth-v2-temperature-humidity-node/) (you can have up to 4 per hub)
 
 Software:
 * Image for Latest lite version of Raspbian - this can be downloaded from [here](https://www.raspberrypi.org/downloads/raspbian/)
 * EmonHub, available from [this github repo](https://github.com/emonhub/emonhub)
+* Git
 * NodeJS
 * Python development tools
-
+* Chariot hub
 
 ## Procedure
 
@@ -72,7 +73,7 @@ _**Important**: all commands assume current location is /home/pi_
 
     `$ git clone https://github.com/emonhub/dev-emonhub.git ~/dev-emonhub && ~/dev-emonhub/install`
 
-* Replace src files and settings file for emon hub with ones from the hub directory in this repo, the settings file is  /etc/default/emonhub ,
+* Install chariot hub. To do so, replace files and settings file for emon hub with ones from the hub directory in this repo,
 
     `$ git clone https://github.com/horizon-institute/chariot.git`
 
@@ -80,28 +81,28 @@ _**Important**: all commands assume current location is /home/pi_
 
     `$ cp emonhub/settings_file.txt /etc/default/emonhub`
 
-* Restart service and check it's running 
+* Restart service and check it's running:
 
     `$ sudo systemctl stop emonhub.service `
     `$ sudo systemctl start emonhub.service `
     `$ sudo systemctl status emonhub.service `
 
-* Clone the local-web-service files onto your pi, npm install the packages needed 
+* Install the chariot local-web-service:
 
     `$ cd chariot/hub/local-web-service`
     `$ npm install`
 
-* Add a start up service for the node app
+* Add a start up service for the node app:
     
     `$ sudo cp chariot/hub/local-web-service/chariot.service /etc/systemd/system/`
     `$ sudo systemctl enable chariot.service`
 
-* Update the URL variable string on line 13 of chariot/hub/local-web-service/routes/index.js to match the URL of your chariot web server
+* Update the URL on line 13 of chariot/hub/local-web-service/routes/index.js to match the URL of your chariot web server (e.g., your Amazon EC2 instance).
 * Register your pi on the installed chariot server (on the web app) using the mac address for interface eth0, find it using:
 
     `$ ifconfig eth0`
 
-* Enable the serial port for the radio on the raspberri pi by updating the line enable_uart=0 to enable_uart=1 in the file /boot/config.txt
+* Enable the serial port for the radio on the raspberri pi by updating the line `enable_uart=0` to `enable_uart=1` in the file `/boot/config.txt`
 
     `$ sudo reboot`
 
