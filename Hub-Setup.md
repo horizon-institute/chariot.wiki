@@ -60,6 +60,8 @@ Navigate to 'advanced settings' to enable SSH.
 
     `$ git clone https://github.com/emonhub/emonhub.git`
 
+    `$ git clone https://github.com/emonhub/dev-emonhub.git ~/dev-emonhub && ~/dev-emonhub/install`
+
 * Replace src files and settings file for emon hub with ones from the hub directory in this repo:
 
     `$ git clone https://github.com/horizon-institute/chariot.git`
