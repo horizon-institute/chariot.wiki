@@ -27,7 +27,7 @@ Returns a json object containing information about all deployments
 ]}]
 ```
 
-### GET /api/deployments/_deployment_id_/data
+### GET /api/deployment/_deployment_id_/data
 
 Returns the sensor data for a deployment. All the following parameters are optional
 * sensors - comma separated list of sensor ids, defaults to all sensors
