@@ -67,8 +67,6 @@ Navigate to 'advanced settings' to enable SSH.
 
 _**Important**: all commands assume current location is /home/pi_
 
-    $ git clone https://github.com/emonhub/emonhub.git
-
     $ git clone https://github.com/emonhub/dev-emonhub.git ~/dev-emonhub && ~/dev-emonhub/install
 
 * Update the firmware of the RFM69 board using the instruction on [this wiki](https://wiki.openenergymonitor.org/index.php/RFM69Pi_V3#Upgrading_RFM69Pi_Firmware_Direct_from_the_Pi)
