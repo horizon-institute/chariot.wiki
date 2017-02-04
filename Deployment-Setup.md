@@ -4,7 +4,7 @@ Once you have set up the web server and the emon hub you are ready to add deploy
 2. Set up the admin user if you haven't done it already. 
 3. Go to 'devices' under the user symbol at the top right. 
 4. Add one or more hubs by clicking on the red '+' button in the lower right hand corner. 
-5. The MAC address for the hubs can be found 
+5. Add the MAC address for the RPi. 
 6. Go back.
 7. Set up deployments by clicking the red '+' button in the lower right hand corner.
 8. Add the hub to the deployment and fill in the deployment details. 
