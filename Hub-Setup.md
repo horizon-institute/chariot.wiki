@@ -97,7 +97,7 @@ _**Important**: all commands assume current location is /home/pi_
 
 * Add a start up service for the node app:
     
-    `$ sudo cp chariot/hub/local-web-service/chariot.service /etc/systemd/system/`
+    `$ sudo cp /home/pi/chariot/hub/local-web-service/chariot.service /etc/systemd/system/`
 
     `$ sudo systemctl enable chariot.service`
 
