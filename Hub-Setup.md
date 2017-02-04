@@ -53,8 +53,6 @@ Navigate to 'advanced settings' to enable SSH.
 
     `$ sudo apt-get install git`
 
-* Update the firmware of the RFM69 board using the instruction on [this wiki](https://wiki.openenergymonitor.org/index.php/RFM69Pi_V3#Upgrading_RFM69Pi_Firmware_Direct_from_the_Pi)
-
 * Install NodeJS, for example, following these [instructions](http://thisdavej.com/beginners-guide-to-installing-node-js-on-a-raspberry-pi/), or in brief:
 
     `$ curl -sL https://deb.nodesource.com/setup_7.x | sudo -E bash -`
@@ -72,6 +70,8 @@ _**Important**: all commands assume current location is /home/pi_
     `$ git clone https://github.com/emonhub/emonhub.git`
 
     `$ git clone https://github.com/emonhub/dev-emonhub.git ~/dev-emonhub && ~/dev-emonhub/install`
+
+* Update the firmware of the RFM69 board using the instruction on [this wiki](https://wiki.openenergymonitor.org/index.php/RFM69Pi_V3#Upgrading_RFM69Pi_Firmware_Direct_from_the_Pi)
 
 * Install chariot hub. To do so, replace files and settings file for emon hub with ones from the hub directory in this repo,
 
