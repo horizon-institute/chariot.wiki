@@ -73,6 +73,8 @@ _**Important**: all commands assume current location is /home/pi_
 
 * Install chariot hub. To do so, replace files and settings file for emon hub with ones from the hub directory in this repo,
 
+     `$ cd /home/pi`
+   
     `$ git clone https://github.com/horizon-institute/chariot.git`
 
     `$ cp -R chariot/hub/emonhub/ .`
