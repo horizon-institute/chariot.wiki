@@ -79,7 +79,7 @@ _**Important**: all commands assume current location is /home/pi_
 
     `$ cp -R chariot/hub/emonhub/ .`
 
-    `$ cp emonhub/settings_file.txt /etc/default/emonhub`
+    `$ sudo cp emonhub/settings_file.txt /etc/default/emonhub`
 
 * Restart service and check it's running:
 
