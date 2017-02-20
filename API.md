@@ -41,11 +41,11 @@ Returns the sensor data for a deployment. All the following parameters are optio
 [
     {"id": 1, "name": "Electricity 1", "location": "Electricity 1", "channels": [
         {"units": "kWh", "friendly_name": "Electricity", "id": 3, "name": "ELEC", "data": [
-            {"t": 1484396686000, "value": 20.0},
-            {"t": 1484396927000, "value": 14.607262292528},
-            {"t": 1484397088000, "value": 22.0947752915268},
-            {"t": 1484398428000, "value": -0.806622165756643},
-            {"t": 1484398484000, "value": 3.25527458137051}]}]} 
+            {"time": 1484396686000, "value": 20.0},
+            {"time": 1484396927000, "value": 14.607262292528},
+            {"time": 1484397088000, "value": 22.0947752915268},
+            {"time": 1484398428000, "value": -0.806622165756643},
+            {"time": 1484398484000, "value": 3.25527458137051}]}]} 
 ]
 ```
 
