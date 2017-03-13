@@ -57,4 +57,9 @@ Method for hub to ping the server
 
 ### POST /api/reading
 
-Endpoint used to post new sensor readings to the server.
+Endpoint used to post new sensor readings to the server. 
+Post with body formatted as form data, with the following 
+* hub - mac address of a hub
+* sensor - id of a sensor
+* channel - id of a channel, eg. TEMP
+* value - sensor value
