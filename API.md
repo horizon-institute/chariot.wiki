@@ -39,9 +39,7 @@ Returns the sensor data for a deployment. All the following parameters are optio
 
 **Example response**
 ```json
-[{
-    "id": 1, 
-    "hub": "12:34:56:78:90:01",
+{
     "sensors": [{
         "id": 7,
         "name": "Electricity 1",
@@ -55,8 +53,18 @@ Returns the sensor data for a deployment. All the following parameters are optio
                 {"time": 1489400836395, "value": 19.999943017821185}
             ]
         }]
+    }],
+    "annotations": [{
+        "id": 1,
+        "text": "Test",
+        "start": "2017-03-10 23:06:23",
+        "end": "2017-03-11 19:18:50",
+        "layer": 1,
+        "author": "admin",
+        "deployment": 1,
+        "created": "2017-03-13 10:41:54"
     }]
-}]
+}
 ```
 
 
