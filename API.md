@@ -14,17 +14,18 @@ Returns a json object containing information about all deployments
 ```json
 [{
     "id": 1, 
-    "hub": {"id": 1, "mac_address": "12:34:56:78:90:01"}, 
-    "sensors": [
-        {"id": 1, "identifier": "7", "channels": [
-            {"friendly_name": "Electricity", "name": "ELEC", "units": "kWh"},
-            {"friendly_name": "Battery", "name": "BATT", "units": "%"}]},
-        {"id": 2, "identifier": "24", "channels": [
-            {"friendly_name": "Temperature", "name": "TEMP", "units": "\u00b0C"}, 
-            {"friendly_name": "Humidity", "name": "HUMI", "units": "%"},
-            {"friendly_name": "Battery", "name": "BATT", "units": "%"},
-            {"friendly_name": "Signal Strength", "name": "RSSI", "units": "%"}]}
-]}]
+    "hub": "12:34:56:78:90:01",
+    "sensors": [{
+        "sensor": {
+            "id": "7",
+            "channels": [
+                {"id": "ELEC", "name": "Electricity", "units": "W"},
+                {"id": "BATT", "name": "Battery", "units": "%"}
+            ]},
+        "cost": 0,
+        "location": "Electricity 1"
+    }]
+}]
 ```
 
 ### GET /api/deployment/_deployment_id_/data
