@@ -50,7 +50,7 @@ Three more steps are required before you can use it:
 
     `$ ifconfig eth0`
 
-3. Configure the sensors as described below [here](### Sensor config).
+3. Configure the sensors as described below  [[here][### Sensor config]].
 
 Done! 
 
