@@ -142,7 +142,7 @@ _**Important**: all commands assume current location is /home/pi_
 The RPi is now configured and will send any data received from the sensors to your web server.
 
 ***
-### Sensor config
+### Sensor-config
 
 * Set the dip switches on the emonTH sensors you wish to use are set according [this page](https://openenergymonitor.org/emon/modules/emonTH) - node ID 23 is for the external sensor.
 * Insert batteries in the emonTH sensors, they are now ready to place for monitoring. 
