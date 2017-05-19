@@ -2,7 +2,7 @@
 
 ## Requirements
 
-Hardware:
+#### Hardware:
 * EmonBase (Raspberry Pi + RFM69 Pi Board) with 8GB SD Card (the hub) - [Link](https://shop.openenergymonitor.com/emonbase-web-connected-base-station/) 
 
 OR if bought separately: 
@@ -12,7 +12,7 @@ OR if bought separately:
 * 8GB SD Card
 * RFM69 Pi Board - [Link](https://shop.openenergymonitor.com/rfm69pi-433mhz-raspberry-pi-base-station-receiver-board/) 
 
-Software:
+#### Software:
 * Image for Latest lite version of Raspbian - this can be downloaded from [here](https://www.raspberrypi.org/downloads/raspbian/)
 * EmonHub, available from [this github repo](https://github.com/emonhub/emonhub)
 * Git
@@ -21,7 +21,6 @@ Software:
 * Chariot hub
 
 ## Procedure
-
 ### Option 1: Ready-made. Use our Chariot-RaspberryPi image.
 
 The simplest option is to use our the Chariot-Pi image available to download [here](https://uon.box.com/s/casecdcwa5tdtcssfnkqqz2ixxybc9os).
@@ -46,9 +45,7 @@ Three more steps are required before you can use it:
 
     `$ ifconfig eth0`
 
-3. Configure the sensors as described [below](#Sensor-config).
-
-Done! 
+3. Configure the sensors as described [here](https://github.com/horizon-institute/chariot/wiki/Sensor-setup). 
 
 ***
 ### Option 2: Step-by-step. Build the Chariot-Pi image from scratch.
