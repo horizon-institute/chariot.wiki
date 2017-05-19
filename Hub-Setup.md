@@ -26,7 +26,36 @@ Software:
 
 ## Procedure
 
-### Prepare the Pi
+### Option 1: Ready-made. Use our Chariot-RaspberryPi image.
+
+The simplest option is to use our the Chariot-Pi image available to download [here](https://uon.box.com/s/casecdcwa5tdtcssfnkqqz2ixxybc9os).
+
+Three more steps are required before you can use it:
+
+1. Before you can use it, it is strongly recommended to update/upgrade the Pi:
+* Burn the image to the Raspberry Pi's MicroSD card and boot up the RPi with the card inserted.
+* Connect a monitor, keyboard, and ethernet cable to the Pi, then power it up. 
+* Login to the RPi -- contact us for the default password. 
+* Update the OS with any security patches.
+
+    `$ sudo apt-get update`
+
+    `$ sudo apt-get upgrage`
+
+    `$ sudo reboot`
+
+2. You need to configure the URL for your webserver, so that the RPi knows where to send your data.
+* Update the URL on line 13 of /home/pi/chariot/hub/local-web-service/routes/index.js to match the URL of your chariot web server (e.g., your Amazon EC2 instance).
+* Register your pi on the installed chariot server (on the web app) using the mac address for interface eth0, find it using:
+
+    `$ ifconfig eth0`
+
+3. Configure the sensors as described below [here](### Sensor config).
+
+Done! 
+
+***
+### Option 2: Step-by-step. Build the Chariot-Pi image from scratch.
 
 * Burn the latest [Raspbian lite image](https://www.raspberrypi.org/downloads/raspbian/) to the SD card and boot up the RPi with the sd card inserted.
 * Connect a monitor, keyboard, and ethernet cable to the Pi, then power it up. 
@@ -101,7 +130,7 @@ _**Important**: all commands assume current location is /home/pi_
 
     `$ sudo systemctl enable chariot.service`
 
-* Update the URL on line 13 of chariot/hub/local-web-service/routes/index.js to match the URL of your chariot web server (e.g., your Amazon EC2 instance).
+* Update the URL on line 13 of /home/pi/chariot/hub/local-web-service/routes/index.js to match the URL of your chariot web server (e.g., your Amazon EC2 instance).
 * Register your pi on the installed chariot server (on the web app) using the mac address for interface eth0, find it using:
 
     `$ ifconfig eth0`
