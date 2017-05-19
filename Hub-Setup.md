@@ -23,11 +23,11 @@ OR if bought separately:
 ## Procedure
 ### Option 1: Ready-made. Use our Chariot-RaspberryPi image.
 
-The simplest option is to use our the Chariot-Pi image available to download [here](https://uon.box.com/s/casecdcwa5tdtcssfnkqqz2ixxybc9os).
+The simplest option is to use our Chariot-Pi image available to download [here](https://uon.box.com/s/casecdcwa5tdtcssfnkqqz2ixxybc9os).
 
-Three more steps are required before you can use it:
+Then, there are three more steps are required before you can use it:
 
-1. Before you can use it, it is strongly recommended to update/upgrade the Pi:
+1. It is strongly recommended to update/upgrade the Pi:
 * Burn the image to the Raspberry Pi's MicroSD card and boot up the RPi with the card inserted.
 * Connect a monitor, keyboard, and ethernet cable to the Pi, then power it up. 
 * Login to the RPi -- contact us for the default password. 
