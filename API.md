@@ -77,6 +77,10 @@ Returns the sensor data for a deployment. All the following parameters are optio
 }
 ```
 
+### PUT /api/deployment/_deployment_id_/prediction
+
+Endpoint used to upload prediction data for a deployment. 
+No real functionality here yet, this is just a placeholder.
 
 ### GET /api/hub/_HUB MAC Address_/ping
 
