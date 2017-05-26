@@ -23,8 +23,18 @@ Returns a json object containing information about all deployments
                 {"id": "BATT", "name": "Battery", "units": "%"}
             ]},
         "cost": 0,
-        "location": "Electricity 1"
-    }]
+        "location": "Electricity 1",
+        "room_width": 0,
+        "room_height": 2.4,
+        "room_length": 0
+    }],
+    "boiler_manufacturer": "",
+    "boiler_model": "",
+    "boiler_output": null,
+    "boiler_efficiency": null,
+    "building_width": 0,
+    "building_height": 0,
+    "building_length": 0
 }]
 ```
 
