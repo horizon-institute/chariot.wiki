@@ -30,7 +30,7 @@ Then, there are three more steps are required before you can use it:
 1. It is strongly recommended to update/upgrade the Pi:
 * Burn the image to the Raspberry Pi's MicroSD card and boot up the RPi with the card inserted.
 * Connect a monitor, keyboard, and ethernet cable to the Pi, then power it up. 
-* Login to the RPi -- contact us for the default password. 
+* Login to the RPi -- contact us for the default username and password. 
 * Update the OS with any security patches.
 
     `$ sudo apt-get update`
