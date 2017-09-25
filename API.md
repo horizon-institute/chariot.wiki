@@ -38,12 +38,43 @@ Returns a json object containing information about all deployments
 }]
 ```
 
+### GET /api/deployment/_deployment_id_/latest
+
+Returns the most recent sensor data for a deployment. 
+
+**Example response**
+```json
+[
+    {
+	"id": 17,
+	"channels": [
+	    {
+		"id": "BATT",
+		"value": 2.4,
+		"time": 1489788939385
+	    },
+	    {
+		"id": "ELEC",
+		"value": 97,
+		"time": 1489788939385
+	    }
+	]
+    }
+]
+```
+
 ### GET /api/deployment/_deployment_id_/data
 
 Returns the sensor data for a deployment. All the following parameters are optional
 * sensors - comma separated list of sensor ids, defaults to all sensors
 * channels - comma separated list of channels, defaults to all non-hidden channels. Use 'all' to output all channels, including normally hidden channels like signal strength and battery
 * simplify - set to false to return all data
+* aggregate - period of time to aggregate data over. eg. using 1h will return the data averaged into 1 hour blocks.
+    * s = second
+    * m = minute
+    * h = hour
+    * d = day
+    * w = week
 * start - limits to data after start date. Formatted like 2017-01-18 16:34:56
 * end - limits to data before end date. Formatted like 2017-01-18 16:34:56
 
