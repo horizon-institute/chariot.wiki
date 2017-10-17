@@ -2,7 +2,10 @@
 
 All API calls require an API key. An API key is created with the server, and can be found via the Django admin interface at /admin. Alternatively there is also an endpoint 
 GET /api/hub/_HUB MAC Address_/token
-
+Use the token by adding the Authorization header to API calls
+```
+Authorization: Token <token>
+```
 
 ## API Calls
 
@@ -24,17 +27,26 @@ Returns a json object containing information about all deployments
             ]},
         "cost": 0,
         "location": "Electricity 1",
-        "room_width": 0,
-        "room_height": 2.4,
-        "room_length": 0
+        "nearest_thermostat": true,
+        "room_area": 20.0,
+        "room_height": 2.4
     }],
-    "boiler_manufacturer": "",
-    "boiler_model": "",
-    "boiler_output": null,
-    "boiler_efficiency": null,
-    "building_width": 0,
-    "building_height": 0,
-    "building_length": 0
+    "thermostats": [{
+        "setting": 20.0,
+        "time": "18:00",
+        "days": "all"
+    },{
+        "setting": 0.0,
+        "time": "22:00",
+        "days": "all"
+    }],
+    "boiler_manufacturer": "Worcester",
+    "boiler_model": "Greenstar 30SI",
+    "boiler_output": 30.0,
+    "boiler_efficiency": 89.8,
+    "boiler_type": "Gas",
+    "building_area": 100.0,
+    "building_height": 10.0
 }]
 ```
 
